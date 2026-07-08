@@ -12,7 +12,7 @@ and is kept in sync with my professional profile.
 
 ## About me
 
-IT Business Analyst with 3+ years of experience bridging business
+IT Business Analyst with 4+ years of experience bridging business
 stakeholders and development teams in Agile environments. Skilled in
 eliciting, analyzing, and documenting business and functional
 requirements, writing clear user stories, and modeling as-is/to-be
