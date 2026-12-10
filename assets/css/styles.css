@@ -109,7 +109,8 @@ body {
 }
 
 .avatar-wrap:hover .contact-popover,
-.avatar-wrap:focus-within .contact-popover {
+.avatar-wrap:focus-within .contact-popover,
+.avatar-wrap.is-intro .contact-popover {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto;
@@ -135,6 +136,80 @@ body {
     transform: translateY(-2px);
     outline: none;
     text-decoration: none;
+}
+
+/* Language toggle inside the contact menu: segmented "EN | VI" pill,
+   current language filled, the other one is a link. */
+.lang-toggle {
+    display: inline-flex;
+    align-items: stretch;
+    height: 30px;
+    padding: 2px;
+    border: 1.5px solid var(--color-text);
+    border-radius: 999px;
+    background-color: var(--color-bg);
+}
+
+.contact-popover .lang-option {
+    width: auto;
+    height: auto;
+    min-width: 34px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    font-family: var(--font-family);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--color-text);
+    line-height: 1;
+    user-select: none;
+}
+
+.contact-popover .lang-option.is-active {
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    cursor: default;
+}
+
+.contact-popover a.lang-option:hover,
+.contact-popover a.lang-option:focus-visible {
+    background-color: #e6e6e6;
+    color: var(--color-text);
+    transform: none;
+}
+
+.contact-popover .divider {
+    width: 1px;
+    height: 24px;
+    background-color: var(--color-text);
+    opacity: 0.25;
+}
+
+/* Screen-only footer below the pages */
+.site-footer {
+    text-align: center;
+    font-size: 9.5pt;
+    color: #555;
+    margin: 0 0 24px;
+}
+
+.site-footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-popover,
+    .contact-popover a {
+        transition: none;
+    }
 }
 
 /* Header */
@@ -298,7 +373,8 @@ ul li {
     }
 
     .screen-avatar,
-    .avatar-wrap {
+    .avatar-wrap,
+    .site-footer {
         display: none !important;
     }
 
@@ -311,9 +387,24 @@ ul li {
         box-shadow: none;
         margin: 0;
         padding: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
-        height: var(--page-height);
-        overflow: hidden;
+        /* Never clip content: if a page grows too long it flows onto the
+           next sheet instead of being silently cut off. */
+        min-height: 0;
+        height: auto;
+        overflow: visible;
         page-break-after: always;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+    }
+
+    .experience-entry {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .cv-section h2 {
+        break-after: avoid;
+        page-break-after: avoid;
     }
 
     .page:last-child {
@@ -369,5 +460,7 @@ ul li {
         opacity: 1;
         transform: none;
         pointer-events: auto;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }

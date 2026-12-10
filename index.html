@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-pdf-name="CV-HienPhung-ITBusinessAnalyst-EN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hien Phung (Tiffany) - IT Business Analyst</title>
     <meta name="description" content="Curriculum Vitae of Hien Phung (Tiffany) - IT Business Analyst based in Ho Chi Minh City">
     <link rel="icon" type="image/png" href="assets/img/avatar.png">
+    <link rel="alternate" hreflang="en" href="https://thanhhienphung.github.io/cv/">
+    <link rel="alternate" hreflang="vi" href="https://thanhhienphung.github.io/cv/vi/">
+    <link rel="alternate" hreflang="x-default" href="https://thanhhienphung.github.io/cv/">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
@@ -14,7 +17,12 @@
         <!-- Avatar with hover contact panel (screen only, hidden in print) -->
         <div class="avatar-wrap">
             <img class="screen-avatar" src="assets/img/avatar.png" alt="Hien Phung" onerror="this.parentElement.style.display='none'">
-            <div class="contact-popover" role="menu" aria-label="Contact links">
+            <div class="contact-popover" role="menu" aria-label="Contact links and language">
+                <span class="lang-toggle" role="group" aria-label="Language">
+                    <span class="lang-option is-active" aria-current="page" title="English">EN</span>
+                    <a class="lang-option lang-switch" href="vi/" hreflang="vi" lang="vi" title="Xem bản tiếng Việt">VI</a>
+                </span>
+                <span class="divider" aria-hidden="true"></span>
                 <a href="https://www.linkedin.com/in/thanhhienphung" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin-in"></i>
                 </a>
@@ -28,7 +36,7 @@
         </div>
 
         <!-- Download Button -->
-        <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+        <button class="download-btn" onclick="downloadPDF()" title="Download the English version as PDF">Download PDF</button>
 
         <!-- PAGE 1 -->
         <div class="page" id="page1">
@@ -101,6 +109,13 @@
                     </ul>
                 </div>
 
+            </section>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="page" id="page2">
+            <!-- Experience (continued) -->
+            <section class="cv-section">
                 <!-- vsource.io -->
                 <div class="experience-entry">
                     <div class="entry-header">
@@ -120,10 +135,7 @@
                     </ul>
                 </div>
             </section>
-        </div>
 
-        <!-- PAGE 2 -->
-        <div class="page" id="page2">
             <!-- Projects -->
             <section class="cv-section">
                 <h2>PROJECTS</h2>
@@ -196,8 +208,13 @@
                 </div>
             </section>
         </div>
+
+        <footer class="site-footer">
+            <i class="fa-brands fa-github"></i>
+            CV template: <a href="https://github.com/lyduchuy1204/cv" target="_blank" rel="noopener">github.com/lyduchuy1204/cv</a>
+        </footer>
     </div>
 
-    <script src="assets/js/print-cv.js"></script>
+    <script src="assets/js/cv.js"></script>
 </body>
 </html>

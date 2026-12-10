@@ -3,6 +3,7 @@
 > IT Business Analyst based in Ho Chi Minh City.
 
 🌐 **Live site:** [thanhhienphung.github.io/cv](https://thanhhienphung.github.io/cv/)
+· 🇻🇳 Vietnamese: [thanhhienphung.github.io/cv/vi](https://thanhhienphung.github.io/cv/vi/)
 
 [![Deploy CV to GitHub Pages](https://github.com/thanhhienphung/cv/actions/workflows/deploy.yml/badge.svg)](https://github.com/thanhhienphung/cv/actions/workflows/deploy.yml)
 
@@ -37,14 +38,16 @@ about business analysis and product delivery.
 
 ```
 cv/
-├── index.html                 # CV entry point (HTML content)
+├── index.html                 # CV in English (default, /)
+├── vi/
+│   └── index.html             # CV in Vietnamese (/vi/), IT keywords kept in English
 ├── README.md                  # This file
 ├── .gitignore                 # Ignored files
 ├── assets/
 │   ├── css/
 │   │   └── styles.css         # Layout and print styles (A4)
 │   ├── js/
-│   │   └── print-cv.js        # "Download PDF" button -> window.print()
+│   │   └── cv.js              # Intro menu (shown 3s on load) + "Download PDF" per language
 │   ├── img/
 │   │   └── avatar.png         # Profile photo
 │   └── docs/
@@ -54,10 +57,23 @@ cv/
         └── deploy.yml         # GitHub Actions: deploy to GitHub Pages
 ```
 
+## Languages
+
+Hover the avatar (or wait for the menu shown for 3 seconds on load) and
+click **VI** / **EN** to switch between the English (`/`) and Vietnamese
+(`/vi/`) versions. Both pages share the same CSS and JS, so keep their
+structure in sync when editing content.
+
 ## Export to PDF
 
-Click **Download PDF** on the page. The browser print dialog opens with
-A4 layout already configured. Choose **Save as PDF** as the destination.
+Click **Download PDF** (EN) or **Tải PDF** (VI). The browser print dialog
+opens with A4 layout already configured and a file name matching the
+version you are viewing (`CV-HienPhung-ITBusinessAnalyst-EN` /
+`-VI`). Choose **Save as PDF** as the destination.
+
+## Credits
+
+CV template: [lyduchuy1204/cv](https://github.com/lyduchuy1204/cv).
 
 ## License
 
