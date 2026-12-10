@@ -71,10 +71,6 @@ opens with A4 layout already configured and a file name matching the
 version you are viewing (`CV-HienPhung-ITBusinessAnalyst-EN` /
 `-VI`). Choose **Save as PDF** as the destination.
 
-## Credits
-
-CV template: [lyduchuy1204/cv](https://github.com/lyduchuy1204/cv).
-
 ## License
 
 MIT © Hien Phung (Tiffany)

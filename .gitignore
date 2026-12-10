@@ -20,3 +20,6 @@ $RECYCLE.BIN/
 .env
 .env.*
 *.local
+
+# Windows crash dumps
+*.stackdump
