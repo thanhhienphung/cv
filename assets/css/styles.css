@@ -350,6 +350,17 @@ body {
     margin-bottom: 4px;
 }
 
+/* Certifications: one compact line, items separated by a dot */
+.cert-line {
+    font-weight: bold;
+}
+
+.cert-line span + span::before {
+    content: "\00B7";
+    margin: 0 10px;
+    font-weight: normal;
+}
+
 /* Lists */
 ul {
     margin-left: 20px;

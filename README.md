@@ -1,4 +1,4 @@
-# Hien Phung (Tiffany) — Curriculum Vitae
+# Hien Phung (Tiffany) - Curriculum Vitae
 
 > IT Business Analyst based in Ho Chi Minh City.
 
