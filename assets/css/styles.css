@@ -333,6 +333,12 @@ body {
     margin-bottom: 4px;
 }
 
+/* Link to a supporting document (e.g. certificate PDF): visibly a link */
+.cv-section a.doc-link {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 /* Certifications: one compact line, items separated by a dot */
 .cert-line {
     font-weight: bold;
