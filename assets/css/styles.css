@@ -339,21 +339,9 @@ body {
     text-underline-offset: 2px;
 }
 
-/* Certifications: one compact line, items separated by a dot */
-.cert-line {
+/* Certifications: one item per line */
+.cert-list li {
     font-weight: bold;
-}
-
-/* Keep each certificate name whole: wrap between items, never inside one */
-.cert-line span {
-    display: inline-block;
-    white-space: nowrap;
-}
-
-.cert-line span + span::before {
-    content: "\00B7";
-    margin: 0 10px;
-    font-weight: normal;
 }
 
 /* Lists */
@@ -467,23 +455,5 @@ ul li {
         pointer-events: auto;
         flex-wrap: wrap;
         justify-content: center;
-    }
-
-    /* Certifications: one item per line with a bullet on small screens */
-    .cert-line span {
-        display: block;
-        white-space: normal;
-        padding-left: 16px;
-        position: relative;
-        margin-bottom: 2px;
-    }
-
-    .cert-line span::before,
-    .cert-line span + span::before {
-        content: "\2022";
-        position: absolute;
-        left: 2px;
-        margin: 0;
-        font-weight: normal;
     }
 }
